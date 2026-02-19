@@ -1,0 +1,169 @@
+chunk_id,policy-link,error-message
+tracy_rule_policy,https://www.regis.edu/policies/tracy-rule-policy,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
+transcript/diploma_financial_hold_exemption_policy,https://www.regis.edu/policies/transcript-diploma-financial-hold-exemption-policy,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
+commemorative_gifts_–_bench_program,https://www.regis.edu/policies/commemorative-gifts-bench-program-policy,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
+commemorative_gifts_–_arboretum_trees,https://www.regis.edu/policies/commemorative-gifts-arboretum-trees-policy,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
+disposal_of_bodily_fluids_policy,https://www.regis.edu/policies/disposal-of-bodily-fluids-policy,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
+energy_conservation/management_policy,https://www.regis.edu/policies/energy-conservation-management-policy,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
+furnishing_and_move_policies_and_procedures,https://www.regis.edu/policies/furnishing-and-move-policies-and-procedures-policy,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
+skateboard_policy,https://www.regis.edu/policies/skateboard-policy,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
+inclement_weather_policy,https://www.regis.edu/policies/inclement-weather-policy,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
+amorous_relationship_policy,https://www.regis.edu/policies/amorous-relationship,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
+campus_closures_–_staff_work_expectations_for_remote_learning_&_remote_workdays,https://www.regis.edu/policies/campus-closures-staff-work-expectations-policy,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
+flexible_work_options_policy,https://www.regis.edu/policies/flexible-work-options-policy,"Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 56, in __init__
+    text = mainContainer.text[mainContainer.text.index(section_keywords_switch[index])+len(section_keywords_switch[index]):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""/home/jshimani/Documents/Policies_ChatBot/regisScraperContent.py"", line 63, in __init__
+    text = mainContainer.text[mainContainer.text.index(""C. The Policy"")+len(""C. The Policy""):].split(section_keywords_switch[index+1])[0]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+"
